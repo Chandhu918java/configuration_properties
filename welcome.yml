@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: Spring-RestApi-Using-Spring-Actuators
+management:
+  endpoints:
+    web:
+      exposure:
+        include:
+        - beans
+        - mappings
